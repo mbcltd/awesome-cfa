@@ -33,6 +33,7 @@ The Chartered Financial Analyst (CFA) Program is awarded by CFA Institute and is
 - [300Hours Free CFA Study Materials](https://300hours.com/the-free-cfa-study-materials-list/) — A curated index of free study material across all three levels: mock exams, practice questions, calculator guides, and a widely-used study planner.
 - [AnalystPrep Free CFA Questions](https://analystprep.com/cfa-level-1-practice-questions/) — Free sign-up gives access to 150+ exam-style questions covering each Learning Outcome Statement; paid upgrade unlocks the full question bank.
 - [CFA Institute Level I Sample Questions](https://www.cfainstitute.org/programs/cfa-program/cfa-program-level-i-sample-questions) — Official free sample questions published by CFA Institute, useful for getting a feel for the exam style before registering.
+- [CredGuild](https://credguild.com) — Free CFA Level I notes for all 102 readings and a 3,369-question bank, with 398 questions free with full explanations and the rest free with an account.
 - [IFT Free Stuff](https://ift.world/freestuff/) — Free study notes, videos, and practice questions for all three CFA levels from a registered CFA Institute Prep Provider.
 - [PopCFA](https://popcfa.com) — Free CFA Level I Ethics question bank with detailed explanations; remaining Level I and Level II topics are available on a paid subscription. (Maintained by the publisher of this list.)
 
